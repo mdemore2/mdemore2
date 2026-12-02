@@ -21,13 +21,13 @@ Add what's playing to your README [here](https://github.com/mdemore2/tidal-readm
 
 ### Last month
 
-<img align=left src="https://images.tidal.com/0/EIsCGIsCIKABKKAB/CAEQBRokMmIyMWU0YzAvODU5Zi80NjQ4L2JkZDMvZTQwMWM1YTRjMWY1IhBNeSBNb3N0IExpc3RlbmVkIgdPQ1RPQkVSKgcjQ0JBREZGMAQ?token=339fd50ac780066e9a9b136eec12e655b742b814">
+<img align=left src="https://images.tidal.com/0/EIsCGIsCIKABKKAB/CAEQBRokMjg3MTEzNDIvNzQ0Yi80NzA1L2FjMzQvZDdjMTY1YTc1YTE1IhBNeSBNb3N0IExpc3RlbmVkIghOT1ZFTUJFUioHI0E4RjdDMjAE?token=fe4b8f621d58f7a25270fd5cded9a6a196c07e02">
 
-1. **Listen2me** by **Foxwarren**
-2. **After The Earthquake** by **Alvvays**
-3. **Marianne** by **Fontaines D.C.**
-4. **Javelin** by **Kevin Morby**
-5. **You Think You Know** by **Ligeia**
+1. **Metal** by **The Beths**
+2. **Can I Mend It?** by **Buck Meek**
+3. **I CARE** by **Turnstile**
+4. **pokemon** by **Wet Leg**
+5. **Townies** by **Wednesday**
 
 
 
