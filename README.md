@@ -21,25 +21,25 @@ Add what's playing to your README [here](https://github.com/mdemore2/tidal-readm
 
 ### Last month
 
-<img align=left src="https://images.tidal.com/0/EIsCGIsCIKABKKAB/CAEQBRokMjg3MTEzNDIvNzQ0Yi80NzA1L2FjMzQvZDdjMTY1YTc1YTE1IhBNeSBNb3N0IExpc3RlbmVkIghOT1ZFTUJFUioHI0E4RjdDMjAE?token=fe4b8f621d58f7a25270fd5cded9a6a196c07e02">
+<img align=left src="https://images.tidal.com/0/EIsCGIsCIKABKKAB/CAEQBRokNmNlZTA3NzcvMzBhNi80NjU2L2I4MWQvYTE2ZjljMjBjOTI5IhBNeSBNb3N0IExpc3RlbmVkIghERUNFTUJFUioHI0E1RTNGRjAE?token=d67574c03ffe8426ce0075b0f4dc9228e28b5600">
 
-1. **Metal** by **The Beths**
-2. **Can I Mend It?** by **Buck Meek**
-3. **I CARE** by **Turnstile**
+1. **Los Angeles** by **Big Thief**
+2. **Avalanche** by **Snocaps**
+3. **Cobra** by **Geese**
 4. **pokemon** by **Wet Leg**
-5. **Townies** by **Wednesday**
+5. **EURO-COUNTRY** by **Cmat**
 
 
 
 ### Last year
 
-<img align=left src="https://resources.tidal.com/images/rewind_icon_2025_267.jpg?rewind2025">
+<img align=left src="https://rewind.tidal.com/2026/rewind_cover_2026_267.jpg">
 
-1. **Add Up My Love** by **Clairo**
-2. **Thinking About You** by **Faye Webster**
-3. **Loretta** by **Ginger Root**
-4. **Show Me How** by **Men I Trust**
-5. **Good Grief** by **Dr. Dog**
+1. **Townies** by **Wednesday**
+2. **Metal** by **The Beths**
+3. **Wristwatch** by **MJ Lenderman**
+4. **Shotput** by **Still Woozy**
+5. **Cobra** by **Geese**
 
 
 <!--
